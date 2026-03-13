@@ -1,0 +1,8 @@
+{
+  "include": ["."],
+  "venvPath": ".",
+  "venv": "myenv",
+  "pythonVersion": "3.11",
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false
+}
